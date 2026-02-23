@@ -1,0 +1,99 @@
+/* styles pour le corps de la page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  .new-task {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 10%;
+  }
+  
+  /* styles pour le titre */
+  h1 {
+    background-color: #4285F4;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* styles pour le formulaire */
+  form {
+    display: flex;
+    align-items: center;
+    margin-left: 10%;
+    margin-bottom: 1%;
+  }
+
+  label {
+    font-size: 18px;
+    margin-right: 10px;
+  }
+  
+  input[type="text"] {
+    border: 2px solid #4285F4;
+    border-radius: 4px;
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  button[type="button"] {
+    background-color: #4285F4;
+    border: none;
+    border-radius: 4px;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    padding: 10px;
+  }
+  
+  /* styles pour la table des tâches */
+  table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 80%;
+  }
+  
+  thead {
+    background-color: #4285F4;
+    color: #FFFFFF;
+  }
+  
+  th,
+  td {
+    border: 1px solid #CCCCCC;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  th {
+    font-size: 18px;
+  }
+  
+  /* styles pour les boutons de la colonne "Actions" */
+  .actions button {
+    background-color: #FFFFFF;
+    border: 1px solid #4285F4;
+    border-radius: 4px;
+    color: #4285F4;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  .actions button:hover {
+    background-color: #4285F4;
+    color: #FFFFFF;
+  }
+
+  #popup-overlay {
+    display: none;
+  }
+
+  #popupNewTask {
+    display: none;
+  }

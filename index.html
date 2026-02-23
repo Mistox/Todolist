@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Ma ToDo List</title>
+    <link rel="stylesheet" href="assets/index.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  </head>
+  <body>
+    <h1>Ma ToDo List</h1>
+
+    <button type="button" id="button-clear" onclick="clearTasks()"><i class='material-icons'>folder_delete</i></button>
+    <button type="button" id="button-add" onclick="openAddTaskPopup()"><i class='material-icons'>add</i></button>
+
+    <div id="popupNewTask">
+      <button id="close-popup" type="button" onclick="closeAddTaskPopup()">
+        <i class='material-icons'>close</i>
+      </button>
+    <div id="popup">
+      <form>
+        <label for="new-task">Nouvelle tâche :</label>
+        <input type="text" id="task-name" placeholder="Entrez une tâche">
+        <button type="button" id="button-add-task" onclick="addTask()">Ajouter</button>
+      </form>
+    </div>
+  </div>
+   <div id="popup-overlay">
+      <button id="close-popup" type="button" onclick="closePopup()">
+        <i class='material-icons'>close</i>
+      </button>
+      <div class="popup">
+          <h2>Modifier la tâche</h2>
+          <form>
+            <label for="nameTask">Nom de la tâche</label>
+            <input type="text" id="taskName" placeholder="Entrez le nom">
+            <label for="descriptionTask">Description de la tâche</label>
+            <input type="text" id="taskDescription" placeholder="Entrez la description">
+            <label for="statusTask">Statut de la tâche</label>
+            <select id="taskStatus">
+              <option id="statut-1" value="todo">A faire</option>
+              <option id="statut-2" value="inprogress">En cours</option>
+              <option id="statut-3" value="done">Terminée</option>
+            </select>
+            <button type="button" id="button-modify-task">Modifier</button>
+          </form>
+      </div>
+   </div>
+    <div>
+      <table>
+        <thead>
+          <tr>
+            <th>Tâche</th>
+            <th>Description</th>
+            <th>Statut</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="task-list">
+        </tbody>
+    </div>
+    <div id="task-info">
+
+    </div>
+  </body>
+</html>
+<script src="assets/index.js"></script>
